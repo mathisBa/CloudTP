@@ -45,6 +45,7 @@ __pycache__/
 *$py.class
 
 # Azurite artifacts
+__tablestorage__
 __blobstorage__
 __queuestorage__
 __azurite_db*__.json

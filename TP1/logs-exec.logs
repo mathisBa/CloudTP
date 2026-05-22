@@ -1,0 +1,33 @@
+(base) mathisbaveye@MacBook-Air-de-Mathis TP1 % func start
+
+
+Azure Functions Core Tools
+Core Tools Version:       4.10.0+2ced9a89e29b04615bc55cd527c074250266362f (64-bit)
+Function Runtime Version: 4.1048.200.26180
+
+[2026-05-22T11:45:46.580Z] Worker process started and initialized.
+
+Functions:
+
+	httpTrigger: [GET,POST] http://localhost:7071/api/httpTrigger
+
+	queueTrigger: queueTrigger
+
+For detailed output, run func with --verbose flag.
+[2026-05-22T11:45:48.415Z] Executing 'Functions.httpTrigger' (Reason='This function was programmatically called via the host APIs.', Id=a198f88a-c06d-439d-aa5d-83e2233868de)
+[2026-05-22T11:45:48.474Z] Executed 'Functions.httpTrigger' (Succeeded, Id=a198f88a-c06d-439d-aa5d-83e2233868de, Duration=67ms)
+[2026-05-22T11:45:48.566Z] Executing 'Functions.queueTrigger' (Reason='New queue message detected on 'messages'.', Id=24a8347c-d976-4fa4-8671-e814b34bf98e)
+[2026-05-22T11:45:48.566Z] Trigger Details: MessageId: 08bdf6f6-a12c-42e7-b8e4-5f0f50a0d508, DequeueCount: 1, InsertedOn: 2026-05-22T11:45:48.000+00:00
+[2026-05-22T11:45:48.576Z] Message reçu depuis la queue: {
+[2026-05-22T11:45:48.576Z]   id: '1779450348438',
+[2026-05-22T11:45:48.576Z]   content: 'Test complet HTTP vers Queue vers Table',
+[2026-05-22T11:45:48.576Z]   createdAt: '2026-05-22T11:45:48.438Z'
+[2026-05-22T11:45:48.576Z] }
+[2026-05-22T11:45:48.581Z] Message écrit dans Table Storage: {
+[2026-05-22T11:45:48.581Z]   partitionKey: 'messages',
+[2026-05-22T11:45:48.581Z]   rowKey: '1779450348438',
+[2026-05-22T11:45:48.581Z]   content: 'Test complet HTTP vers Queue vers Table',
+[2026-05-22T11:45:48.581Z]   createdAt: '2026-05-22T11:45:48.438Z'
+[2026-05-22T11:45:48.581Z] }
+[2026-05-22T11:45:48.582Z] Executed 'Functions.queueTrigger' (Succeeded, Id=24a8347c-d976-4fa4-8671-e814b34bf98e, Duration=18ms)
+[2026-05-22T11:45:51.624Z] Host lock lease acquired by instance ID '000000000000000000000000974F102F'.
